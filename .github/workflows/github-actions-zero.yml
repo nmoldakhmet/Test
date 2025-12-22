@@ -2,7 +2,7 @@ name: GitHub Actions Zero
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs: 
   run-github-actions-env: 
